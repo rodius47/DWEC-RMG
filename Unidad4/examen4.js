@@ -1,4 +1,5 @@
 window.onload = function() {
+    let sala1=false;
     let bicicleta = {
         codigo: 1,
         admin: false,
@@ -65,6 +66,7 @@ window.onload = function() {
             mostrarObjeto(biciCreada);
 
             if(cuerpo == "true" && ruedas == 2 && manillar == "true" && frenos == "true"){
+                sala1 = true;
                 window.location.href = "pag2.html";
 
             }else {
@@ -73,7 +75,35 @@ window.onload = function() {
         }else{
         alert("Primero introduzca el nombre porfavor");
         }
-    });
+        });
+
+        // let respAdiv = document.getElementById("respAdiv");
+        // respAdiv.addEventListener("click", function(){
+        //     if(nom != undefined){
+                
+        //         let adivinanza = document.getElementById("adivinanza").value;
+            
+        //         // let biciCreada = bicicleta;
+        //         // biciCreada.insertarDatos(nom, cuerpo, ruedas, manillar, frenos);
+
+        //         // mostrarObjeto(biciCreada);
+                
+
+        //         if(adivinanza == "pirita"){
+        //             alert("Palabra :" + adivinanza);
+        //             window.location.href = "pag2.html";
+
+        //         }else if(adivinanza == "paltano"){
+        //             alert("Palabra :" + adivinanza);
+
+        //         }else{
+        //             alert("Palabra :" + adivinanza);
+        //             alert(`Buen intento ${nom}, pero así no vas a llegar muy lejos (literalmente)`);
+        //         }
+        //     }else{
+        //     alert("Primero introduzca el nombre porfavor");
+        //     }
+        // });
     
     
 }
