@@ -1,4 +1,4 @@
-class Vehiculo{
+export class Vehiculo{
     // Propiedad estatica
     static totalVehiculos = 0;
     #dueño = "";
