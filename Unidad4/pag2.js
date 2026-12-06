@@ -13,6 +13,15 @@ window.onload = function(){
     // Se utiliza el spread para crear una copia 
     let copiayudas = [...ayudas];
 
+    // Utilizar metodo map()
+    let nivel = copiayudas.map(ayuda => ayuda.toUpperCase());
+
+    // Utilizar metodo filter()
+    let ayudasValidas = nivel.filter(ayuda => ayuda.includes("PISTA"));
+
+    // Utilizar metodo find()
+    let primeraAyuda = ayudasValidas.find(ayuda => ayuda === "PISTA1");
+
         respAdiv.addEventListener("click", function(){
             // if(nom != undefined){
                 
