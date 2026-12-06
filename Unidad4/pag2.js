@@ -1,5 +1,17 @@
 window.onload = function(){
     let respAdiv = document.getElementById("respAdiv");
+    let pistas = new Map([
+        ["pista1", "No es un platano"],
+        ["pista2", "Se trata de una metal"],
+        ["pista3", "La palabra se parece a ´pirata´"]
+    ]);
+    let pistasDadas = new Set();
+
+    // Con esto se combierte el Map en un Array
+    let ayudas = Array.from(pistas.keys());
+
+    // Se utiliza el spread para crear una copia 
+    let copiayudas = [...ayudas];
 
         respAdiv.addEventListener("click", function(){
             // if(nom != undefined){
